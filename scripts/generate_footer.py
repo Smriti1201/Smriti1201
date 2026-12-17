@@ -147,7 +147,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg"
         text-anchor="middle"
         font-family="monospace"
         font-size="12" fill="#c084fc">
-        DESIGNED WITH LOVE BY SMRITI SINGH
+        DESIGNED &amp; DEVELOPED BY SMRITI SINGH
     </text>
 
     <text x="450" y="327"
