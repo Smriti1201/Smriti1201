@@ -47,7 +47,7 @@
 
     <text x="25" y="125"
         font-family="monospace"
-        font-size="12" fill="#c8b5cf">
+        font-size="12" fill="#69465f">
         SEP 2025 - MAR 2026 | IIT KANPUR INCUBATED
     </text>
 
@@ -1323,7 +1323,7 @@
     </text>
 
     <text x="78" y="352"
-        font-size="13" fill="#c8b5cf">
+        font-size="13" fill="#69465f">
         Developed Qt/QML dashboards for live vehicle sensor data.
     </text>
     
@@ -1347,7 +1347,7 @@
     </text>
 
     <text x="78" y="427"
-        font-size="13" fill="#c8b5cf">
+        font-size="13" fill="#69465f">
         Integrated an 8-camera system with YOLOv3 detection.
     </text>
     
@@ -1371,7 +1371,7 @@
     </text>
 
     <text x="78" y="502"
-        font-size="13" fill="#c8b5cf">
+        font-size="13" fill="#69465f">
         Customised U-Boot, flashed operating systems and tested Ethernet.
     </text>
     
@@ -1395,7 +1395,7 @@
     </text>
 
     <text x="78" y="577"
-        font-size="13" fill="#c8b5cf">
+        font-size="13" fill="#69465f">
         Assisted with KiCad layouts, soldering and prototype validation.
     </text>
     

@@ -175,7 +175,7 @@
             <text y="38"
                 text-anchor="middle"
                 font-size="10"
-                fill="#e9d5ff">
+                fill="#69465f">
                 C++
             </text>
         </g>
@@ -202,7 +202,7 @@
             <text y="38"
                 text-anchor="middle"
                 font-size="10"
-                fill="#e9d5ff">
+                fill="#69465f">
                 Python
             </text>
         </g>
@@ -229,7 +229,7 @@
             <text y="38"
                 text-anchor="middle"
                 font-size="10"
-                fill="#e9d5ff">
+                fill="#69465f">
                 Linux
             </text>
         </g>
@@ -256,7 +256,7 @@
             <text y="38"
                 text-anchor="middle"
                 font-size="10"
-                fill="#e9d5ff">
+                fill="#69465f">
                 Qt
             </text>
         </g>
@@ -283,7 +283,7 @@
             <text y="38"
                 text-anchor="middle"
                 font-size="10"
-                fill="#e9d5ff">
+                fill="#69465f">
                 ESP32
             </text>
         </g>
@@ -310,7 +310,7 @@
             <text y="38"
                 text-anchor="middle"
                 font-size="10"
-                fill="#e9d5ff">
+                fill="#69465f">
                 Arduino
             </text>
         </g>
@@ -337,7 +337,7 @@
             <text y="38"
                 text-anchor="middle"
                 font-size="10"
-                fill="#e9d5ff">
+                fill="#69465f">
                 Docker
             </text>
         </g>
@@ -364,7 +364,7 @@
             <text y="38"
                 text-anchor="middle"
                 font-size="10"
-                fill="#e9d5ff">
+                fill="#69465f">
                 Git
             </text>
         </g>
@@ -391,7 +391,7 @@
             <text y="38"
                 text-anchor="middle"
                 font-size="10"
-                fill="#e9d5ff">
+                fill="#69465f">
                 RPi
             </text>
         </g>
@@ -418,7 +418,7 @@
             <text y="38"
                 text-anchor="middle"
                 font-size="10"
-                fill="#e9d5ff">
+                fill="#69465f">
                 KiCad
             </text>
         </g>
@@ -445,7 +445,7 @@
             <text y="38"
                 text-anchor="middle"
                 font-size="10"
-                fill="#e9d5ff">
+                fill="#69465f">
                 RTL
             </text>
         </g>
@@ -472,7 +472,7 @@
             <text y="38"
                 text-anchor="middle"
                 font-size="10"
-                fill="#e9d5ff">
+                fill="#69465f">
                 STM32
             </text>
         </g>
@@ -489,7 +489,7 @@
 
     <text x="235" y="590"
         text-anchor="middle"
-        font-size="14" fill="#e9d5ff">
+        font-size="14" fill="#69465f">
         Hardware meets software.
     </text>
 

@@ -7,7 +7,7 @@
   <source media="(prefers-color-scheme: dark)"
           srcset="./assets/hero.svg?v=3">
   <source media="(prefers-color-scheme: light)"
-          srcset="./assets/hero-light.svg?v=1">
+          srcset="./assets/hero-light.svg?v=2">
   <img src="./assets/hero.svg?v=3" width="100%" alt="Smriti Singh - Sakura Circuit"/>
 </picture>
 
@@ -30,7 +30,7 @@
   <source media="(prefers-color-scheme: dark)"
           srcset="./assets/about-life.svg?v=3">
   <source media="(prefers-color-scheme: light)"
-          srcset="./assets/about-life-light.svg?v=1">
+          srcset="./assets/about-life-light.svg?v=2">
   <img src="./assets/about-life.svg?v=3" width="100%" alt="Engineering capabilities and hobbies"/>
 </picture>
 

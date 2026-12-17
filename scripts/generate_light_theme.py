@@ -8,6 +8,8 @@ ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 
 PALETTE = {
+    "#c8b5cf": "#69465f",
+    "#392039": "#fbcfe8",
     # Backgrounds
     "#100d16": "#fff7fb",
     "#211629": "#fce7f3",
@@ -32,6 +34,7 @@ PALETTE = {
     # Text colours
     "#f9a8d4": "#9d174d",
     "#d8b4fe": "#6b21a8",
+    "#e9d5ff": "#69465f",
     "#ffffff": "#4a1942",
     "#fff": "#4a1942",
 
@@ -86,6 +89,21 @@ def convert_theme(filename):
             )
 
     light_svg = "".join(converted)
+
+    # Light-mode availability badge.
+    if filename == "hero.svg":
+        light_svg = light_svg.replace(
+            'fill="#30172d"',
+            'fill="#dcfce7"',
+            1
+        )
+
+        light_svg = re.sub(
+            r'fill="#9d174d"(\s*>\s*OPEN TO OPPORTUNITIES)',
+            r'fill="#166534"\1',
+            light_svg
+        )
+
 
     # Embed pastel character in hero and identity cards.
     if filename in ("hero.svg", "identity.svg"):
