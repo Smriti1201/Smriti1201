@@ -1,3 +1,4 @@
+import base64
 
 from pathlib import Path
 import re
@@ -85,6 +86,31 @@ def convert_theme(filename):
             )
 
     light_svg = "".join(converted)
+
+    # Embed pastel character in hero and identity cards.
+    if filename in ("hero.svg", "identity.svg"):
+        pastel = ASSETS / "character-light.png"
+
+        if not pastel.exists():
+            raise FileNotFoundError(pastel)
+
+        image_data = base64.b64encode(
+            pastel.read_bytes()
+        ).decode("ascii")
+
+        light_svg, count = re.subn(
+            r'data:image/png;base64,[A-Za-z0-9+/=]+',
+            lambda m: "data:image/png;base64," + image_data,
+            light_svg,
+            count=1
+        )
+
+        if count != 1:
+            raise ValueError(
+                f"Character image not found in {filename}"
+            )
+
+        print(f"Pastel artwork embedded in {filename}")
 
     # Validate XML before saving.
     ET.fromstring(light_svg)
