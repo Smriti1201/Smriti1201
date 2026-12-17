@@ -3,7 +3,13 @@
 
 <!-- SAKURA CIRCUIT | HERO -->
 
-<img src="./assets/hero.svg?v=2" width="100%" alt="Smriti Singh - Sakura Circuit"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+          srcset="./assets/hero.svg?v=3">
+  <source media="(prefers-color-scheme: light)"
+          srcset="./assets/hero-light.svg?v=1">
+  <img src="./assets/hero.svg?v=3" width="100%" alt="Smriti Singh - Sakura Circuit"/>
+</picture>
 
 <br/>
 <a href="mailto:smritisingh1206@gmail.com">
@@ -20,31 +26,61 @@
 
 <!-- ABOUT AND HOBBIES -->
 
-<img src="./assets/about-life.svg?v=1" width="100%" alt="Engineering capabilities and hobbies"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+          srcset="./assets/about-life.svg?v=3">
+  <source media="(prefers-color-scheme: light)"
+          srcset="./assets/about-life-light.svg?v=1">
+  <img src="./assets/about-life.svg?v=3" width="100%" alt="Engineering capabilities and hobbies"/>
+</picture>
 
 <br/><br/>
 
 <!-- TECHNOLOGY STACK -->
 
-<img src="./assets/stack.svg?v=1" width="100%" alt="Animated technology orbit"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+          srcset="./assets/stack.svg?v=3">
+  <source media="(prefers-color-scheme: light)"
+          srcset="./assets/stack-light.svg?v=1">
+  <img src="./assets/stack.svg?v=3" width="100%" alt="Animated technology orbit"/>
+</picture>
 
 <br/><br/>
 
 <!-- PROFESSIONAL EXPERIENCE -->
 
-<img src="./assets/experience.svg?v=1" width="100%" alt="Embedded systems internship experience"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+          srcset="./assets/experience.svg?v=3">
+  <source media="(prefers-color-scheme: light)"
+          srcset="./assets/experience-light.svg?v=1">
+  <img src="./assets/experience.svg?v=3" width="100%" alt="Embedded systems internship experience"/>
+</picture>
 
 <br/><br/>
 
 <!-- DEVELOPER IDENTITY -->
 
-<img src="./assets/identity.svg?v=2" width="100%" alt="Holographic developer identity and GitHub dashboard"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+          srcset="./assets/identity.svg?v=3">
+  <source media="(prefers-color-scheme: light)"
+          srcset="./assets/identity-light.svg?v=1">
+  <img src="./assets/identity.svg?v=3" width="100%" alt="Holographic developer identity and GitHub dashboard"/>
+</picture>
 
 <br/><br/>
 
 <!-- PROJECT SHOWCASE -->
 
-<img src="./assets/projects.svg?v=1" width="100%" alt="Featured engineering projects"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+          srcset="./assets/projects.svg?v=3">
+  <source media="(prefers-color-scheme: light)"
+          srcset="./assets/projects-light.svg?v=1">
+  <img src="./assets/projects.svg?v=3" width="100%" alt="Featured engineering projects"/>
+</picture>
 
 <br/><br/>
 
@@ -58,13 +94,26 @@
 
 <h2>🌸 My Contribution Universe</h2>
 
-<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D GitHub contribution city"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+          srcset="./profile-3d-contrib/profile-night-view.svg">
+  <source media="(prefers-color-scheme: light)"
+          srcset="./profile-3d-contrib/profile-season.svg">
+  <img src="./profile-3d-contrib/profile-night-view.svg"
+       width="100%" alt="3D GitHub contribution city"/>
+</picture>
 
 <br/><br/>
 
 <!-- CONTACT FOOTER -->
 
-<img src="./assets/footer.svg?v=1" width="100%" alt="Let's build something together"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+          srcset="./assets/footer.svg?v=3">
+  <source media="(prefers-color-scheme: light)"
+          srcset="./assets/footer-light.svg?v=1">
+  <img src="./assets/footer.svg?v=3" width="100%" alt="Let's build something together"/>
+</picture>
 
 <br/>
 
