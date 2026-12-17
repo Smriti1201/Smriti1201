@@ -6,7 +6,9 @@
 <img src="./assets/hero.svg?v=2" width="100%" alt="Smriti Singh - Sakura Circuit"/>
 
 <br/>
-
+<a href="mailto:smritisingh1206@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact_Me-ec4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me"/>
+</a>
 <a href="https://www.linkedin.com/in/smriti-singh-8a191a289/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-ec4899?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
